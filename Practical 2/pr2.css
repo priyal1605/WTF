@@ -1,0 +1,45 @@
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, Geneva, sans-serif;
+}
+
+/* Body */
+body{
+    background:#eef3f8;
+    color:#222;
+    line-height:1.7;
+}
+
+/* Header using Flexbox */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px;
+    background:#00695c;
+    color:#ffffff;
+}
+
+.logo h2{
+    margin-bottom:8px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ffffff;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
